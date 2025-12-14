@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="qr-code_cozinha" size="1.000000 1.000000" />
+    <ImageTarget name="qr-code_quarto" size="1.000000 1.000000" />
+    <ImageTarget name="LivroQuarto3" size="1.000000 1.332223" />
+    <ImageTarget name="TapeteBanheiro" size="1.000000 1.332223" />
+    <ImageTarget name="CriadoQuarto2" size="1.000000 1.332223" />
+    <ImageTarget name="ComputadorQuarto1" size="1.000000 0.562226" />
+    <ImageTarget name="CobertasQuarto1" size="1.000000 1.332223" />
+    <ImageTarget name="FiltroCozinha" size="1.000000 1.332223" />
+    <ImageTarget name="QuadroCozinha" size="1.000000 1.332223" />
+    <ImageTarget name="VasoSala" size="1.000000 1.332223" />
+    <ImageTarget name="QuadroSala" size="1.000000 1.332223" />
+    <ImageTarget name="Marcador_3" size="10.000000 10.000000" />
+    <ImageTarget name="Marcador_2" size="10.000000 10.000000" />
+    <ImageTarget name="Marcador_1" size="10.000000 10.000000" />
+  </Tracking>
+</QCARConfig>
